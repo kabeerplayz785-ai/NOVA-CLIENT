@@ -18,7 +18,7 @@ public class NovaClient implements ClientModInitializer {
                 "key.nova.menu",
                 InputUtil.Type.KEYSYM,
                 GLFW.GLFW_KEY_RIGHT_SHIFT,
-                "category.nova"
+                KeyBinding.Category.create("nova:main")
             )
         );
 
